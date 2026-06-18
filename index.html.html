@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Favorite Recipes</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background-color: #f4f7fb;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(135deg, #ff7043, #ff9800);
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        header p {
+            margin-top: 10px;
+        }
+
+        nav {
+            background-color: #ffffff;
+            padding: 15px;
+            position: sticky;
+            top: 0;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            z-index: 100;
+        }
+
+        nav ul {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            list-style: none;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #ff7043;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #e64a19;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1000px;
+            margin: 30px auto;
+        }
+
+        section {
+            background: white;
+            padding: 25px;
+            margin-bottom: 25px;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+        }
+
+        h2 {
+            color: #ff7043;
+            margin-bottom: 15px;
+        }
+
+        h3 {
+            margin: 15px 0 10px;
+            color: #444;
+        }
+
+        ul, ol {
+            margin-left: 25px;
+            margin-bottom: 15px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        .top-link {
+            display: inline-block;
+            margin-top: 20px;
+            text-decoration: none;
+            background-color: #ff7043;
+            color: white;
+            padding: 10px 15px;
+            border-radius: 5px;
+        }
+
+        .top-link:hover {
+            background-color: #e64a19;
+        }
+
+        footer {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            margin-top: 30px;
+        }
+
+        footer a {
+            color: #ffb74d;
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+
+        .note {
+            background-color: #fff3cd;
+            border-left: 5px solid #ffc107;
+            padding: 15px;
+            margin-top: 15px;
+        }
+    </style>
+</head>
+
+<body id="top">
+
+    <header>
+        <h1>My Favorite Recipes</h1>
+        <p>A collection of simple and delicious meals I enjoy preparing.</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#pilau">Pilau Rice</a></li>
+            <li><a href="#pancakes">Pancakes</a></li>
+            <li><a href="#fruit-salad">Fruit Salad</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+
+        <section>
+            <h2>Welcome</h2>
+
+            <p>
+                Cooking is one of my favourite hobbies.<br>
+                I enjoy trying different recipes and sharing meals with friends and family.
+            </p>
+
+            <p>
+                This webpage contains three of my favourite recipes, including their ingredients and preparation steps.
+            </p>
+
+            <div class="note">
+                <strong>Tip:</strong> Use the navigation menu above to jump directly to any recipe section.
+            </div>
+        </section>
+
+        <section id="pilau">
+
+            <h2>Pilau Rice</h2>
+
+            <p>
+                Pilau is a popular East African dish prepared using rice, spices, and meat.
+            </p>
+
+            <h3>Ingredients</h3>
+
+            <ul>
+                <li>2 cups of rice</li>
+                <li>500 g beef pieces</li>
+                <li>1 onion</li>
+                <li>2 tomatoes</li>
+                <li>2 cloves of garlic</li>
+                <li>1 teaspoon pilau masala</li>
+                <li>Cooking oil</li>
+                <li>Salt to taste</li>
+            </ul>
+
+            <h3>Preparation Steps</h3>
+
+            <ol>
+                <li>Boil the beef until tender.</li>
+                <li>Fry onions and garlic until golden brown.</li>
+                <li>Add tomatoes and cook until soft.</li>
+                <li>Add the beef and pilau spices.</li>
+                <li>Add rice and water, then stir thoroughly.</li>
+                <li>Cover and cook until the rice is ready.</li>
+            </ol>
+
+            <a href="#top" class="top-link">Back to Top</a>
+
+        </section>
+
+        <section id="pancakes">
+
+            <h2>Homemade Pancakes</h2>
+
+            <p>
+                Pancakes are easy to prepare and perfect for breakfast or a quick snack.
+            </p>
+
+            <h3>Ingredients</h3>
+
+            <ul>
+                <li>2 cups of flour</li>
+                <li>2 eggs</li>
+                <li>1½ cups of milk</li>
+                <li>2 tablespoons sugar</li>
+                <li>1 teaspoon baking powder</li>
+                <li>Butter or cooking oil</li>
+            </ul>
+
+            <h3>Preparation Steps</h3>
+
+            <ol>
+                <li>Mix all dry ingredients in a bowl.</li>
+                <li>Add eggs and milk gradually.</li>
+                <li>Whisk until the mixture is smooth.</li>
+                <li>Heat a lightly greased pan.</li>
+                <li>Pour the batter and cook both sides until golden brown.</li>
+                <li>Serve with honey, fruits, or syrup.</li>
+            </ol>
+
+            <a href="#top" class="top-link">Back to Top</a>
+
+        </section>
+
+        <section id="fruit-salad">
+
+            <h2>Fresh Fruit Salad</h2>
+
+            <p>
+                Fruit salad is healthy, refreshing, and rich in vitamins.
+            </p>
+
+            <h3>Ingredients</h3>
+
+            <ul>
+                <li>1 mango</li>
+                <li>1 pineapple</li>
+                <li>2 bananas</li>
+                <li>1 apple</li>
+                <li>1 orange</li>
+                <li>Fresh lemon juice</li>
+            </ul>
+
+            <h3>Preparation Steps</h3>
+
+            <ol>
+                <li>Wash all fruits thoroughly.</li>
+                <li>Peel and cut the fruits into small pieces.</li>
+                <li>Mix them in a large bowl.</li>
+                <li>Add a little lemon juice.</li>
+                <li>Chill before serving.</li>
+            </ol>
+
+            <a href="#top" class="top-link">Back to Top</a>
+
+        </section>
+
+    </div>
+
+    <footer id="contact">
+
+        <h2>Contact Me</h2>
+
+        <p>
+            Have a recipe suggestion? Send me an email:
+        </p>
+
+        <p>
+            <a href="mailto:Ssnwanjala@yahoo.com.com">
+                Ssnwanjala@yahoo.com
+            </a>
+        </p>
+
+        <br>
+
+        <p>
+            Visit my favourite cooking website:
+            <a href="https://www.allrecipes.com" target="_blank">
+                AllRecipes
+            </a>
+        </p>
+
+        <p style="margin-top: 15px;">
+            © 2026 My Favorite Recipes
+        </p>
+
+    </footer>
+
+</body>
+</html>
